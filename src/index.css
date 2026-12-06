@@ -1,0 +1,41 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap');
+:root{font-family:"DM Sans",sans-serif;color:#172033;background:#f5f7fc;font-synthesis:none;text-rendering:optimizeLegibility}
+*{box-sizing:border-box}
+body{margin:0;min-width:320px;background:radial-gradient(ellipse at 10% 0%,#e9eaff 0,transparent 32%),#f5f7fc;color:#172033}
+button,input,textarea,select{font:inherit}
+nav{height:76px;padding:0 max(24px,calc((100% - 1120px)/2));display:flex;align-items:center;gap:27px;background:rgba(255,255,255,.88);backdrop-filter:blur(18px);border-bottom:1px solid #e9edf5;position:sticky;top:0;z-index:5}
+nav b{font:800 21px "Plus Jakarta Sans",sans-serif;letter-spacing:-.8px;color:#202b50;margin-right:20px}
+nav b:before{content:"R";display:inline-grid;place-items:center;width:34px;height:34px;margin-right:10px;border-radius:11px;background:linear-gradient(135deg,#7068f5,#a18bff);color:white;font-size:17px;box-shadow:0 6px 15px #756cf54a}
+nav a,nav button{color:#65708a;text-decoration:none;font-weight:700;font-size:14px;transition:.2s}
+nav a:hover,nav a.active{color:#665cf1}
+nav button{border:0;background:#f0efff;color:#6358e9;padding:10px 16px;border-radius:11px;cursor:pointer}
+.sp{flex:1}
+main{width:min(100% - 36px,760px);margin:42px auto 80px}
+.card{background:#fff;border:1px solid #e9edf5;border-radius:20px;padding:25px;margin-bottom:20px;box-shadow:0 8px 30px rgba(31,45,85,.045)}
+h1,h2,h3{font-family:"Plus Jakarta Sans",sans-serif;color:#1b2541;letter-spacing:-.6px}
+h2{font-size:25px;margin:0 0 22px}h3{font-size:19px;margin:0 0 18px}
+p{line-height:1.7}
+input,textarea,select{width:100%;padding:13px 15px;margin:7px 0 13px;border:1px solid #e2e7f0;border-radius:12px;background:#fbfcff;color:#202943;outline:none;transition:.2s}
+input:focus,textarea:focus,select:focus{border-color:#8980fa;box-shadow:0 0 0 4px #8178f21c;background:white}
+textarea{min-height:110px;resize:vertical}
+input[type=file]{padding:10px;background:#fafbff}
+input[type=file]::file-selector-button{border:0;border-radius:8px;background:#eeedff;color:#6258e9;padding:8px 12px;margin-right:12px;font-weight:700;cursor:pointer}
+.btn{background:linear-gradient(135deg,#7068f5,#8b79f7);color:#fff;border:0;padding:11px 18px;border-radius:11px;cursor:pointer;margin:4px 5px 4px 0;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;font-weight:700;font-size:13px;box-shadow:0 5px 12px #776cf52b;transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-1px);box-shadow:0 8px 18px #776cf53b}
+.btn.d{background:#fff0f1;color:#d94d61;box-shadow:none}.btn.g{background:#f0f2f8;color:#65708a;box-shadow:none}
+.btn:disabled{opacity:.6;cursor:wait;transform:none}
+.err{color:#d64b60;background:#fff1f3;padding:10px 13px;border-radius:10px;font-size:13px}
+.ok{color:#16845e;background:#eaf9f2;padding:10px 13px;border-radius:10px;font-size:13px}
+.muted{color:#929bb0;font-size:12px}
+.cm{border-top:1px solid #edf0f6;padding:15px 0}
+img.pic{width:100%;max-height:480px;object-fit:cover;border-radius:15px;margin:10px 0 14px}
+.avatar{width:104px;height:104px;border-radius:28px;object-fit:cover;border:4px solid white;box-shadow:0 5px 20px #29365b20}
+.modal{position:fixed;inset:0;background:rgba(17,24,48,.52);backdrop-filter:blur(5px);display:flex;align-items:center;justify-content:center;z-index:10;padding:18px}
+.modal .card{width:min(500px,92vw);box-shadow:0 24px 80px #10193635}
+form.card{max-width:100%}
+form.card>h2{margin-bottom:24px}
+form.card .btn{min-width:120px}
+@media(max-width:650px){nav{height:auto;min-height:68px;padding:12px 16px;gap:13px;flex-wrap:wrap}nav b{width:100%;margin:0}nav b:before{width:30px;height:30px}nav a,nav button{font-size:12px}main{width:min(100% - 24px,760px);margin:22px auto 50px}.card{padding:19px;border-radius:16px}h2{font-size:22px}}
+
+.card>p{overflow-wrap:anywhere}.card>div{margin-top:10px}label{font-weight:600;color:#59647d}button:focus-visible,a:focus-visible{outline:3px solid #aaa4ff;outline-offset:3px}
